@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Canım Anneme Sürpriz ❤️</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #fff5f8 0%, #ffe3ec 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 20px;
+        }
+        .mektup-zarfi {
+            background: white;
+            max-width: 650px;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 50px rgba(216, 27, 96, 0.1);
+            border: 2px solid #ff85a1;
+            text-align: center;
+            margin-bottom: 30px;
+            position: relative;
+        }
+        h1 { color: #d81b60; font-size: 2.2em; }
+        .mektup-metni {
+            text-align: left;
+            line-height: 1.8;
+            color: #444;
+            font-size: 1.1em;
+            margin: 20px 0;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+        /* İltifat Butonu Stili */
+        #iltifat-kutusu {
+            min-height: 60px;
+            margin: 20px 0;
+            padding: 15px;
+            background: #fff9fb;
+            border-radius: 10px;
+            color: #d81b60;
+            font-weight: bold;
+            font-size: 1.3em;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px dashed #ff85a1;
+        }
+        .sihirli-buton {
+            background: #ff4d6d;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 5px 15px rgba(255, 77, 109, 0.4);
+        }
+        .sihirli-buton:hover {
+            background: #ff758f;
+            transform: scale(1.05);
+        }
+        .cicekler { font-size: 2em; margin: 15px 0; }
+    </style>
+</head>
+<body>
+
+    <div class="mektup-zarfi">
+        <div class="cicekler">🌸 🌷 🌹 🌷 🌸</div>
+        <h1>Canım Annem, İyi Ki Varsın!</h1>
+        
+        <div class="mektup-metni">
+            Biliyorum, bazen kelimeler seni ne kadar çok sevdiğimi anlatmaya yetmiyor. Sen benim dünyadaki en güvenli limanım, en iyi arkadaşımsın. Senin sevginle büyümem benim en büyük şansım. Bu mektubu her açtığında yüzünde bir gülümseme olsun istedim. <br><br>
+            Aşağıdaki sihirli butona basmanı istiyorum, çünkü senin hakkında söyleyecek o kadar çok güzel şeyim var ki!
+        </div>
+
+        <!-- İltifatların görüneceği yer -->
+        <div id="iltifat-kutusu">Buraya dokun ve neler olacağını gör... ✨</div>
+
+        <button class="sihirli-buton" onclick="iltifatEt()">Sihirli Tuşa Bas! ✨</button>
+
+        <div class="cicekler" style="margin-top:30px;">💐 🌻 🌼 🌸</div>
+    </div>
+
+    <script>
+        const iltifatlar = [
+            "Dünyanın en güzel gülen annesisin! 😊",
+            "Senin kalbin pamuktan bile daha yumuşak. ❤️",
+            "Sen varken her zorluk bana kolay geliyor. 💪",
+            "Dünyanın en lezzetli yemeklerini sen yapıyorsun! 🍳",
+            "Senin şefkatin dünyayı daha güzel bir yer yapıyor. 🌍",
+            "Benim kahramanım sensin! 🦸‍♀️",
+            "Senin gibi sabırlı ve sevgi dolu bir anne dünyada tek! 🌟",
+            "Her zaman en doğru yolu bana sen gösteriyorsun. 🧭",
+            "Senin bir sarılman bütün dertlerimi unutturuyor. 🤗",
+            "Seninle vakit geçirmek hayatımın en güzel yanı! ✨"
+        ];
+
+        function iltifatEt() {
+            const kutu = document.getElementById('iltifat-kutusu');
+            const rastgele = Math.floor(Math.random() * iltifatlar.length);
+            kutu.innerText = iltifatlar[rastgele];
+            
+            // Küçük bir efekt
+            kutu.style.transform = "scale(1.1)";
+            setTimeout(() => { kutu.style.transform = "scale(1)"; }, 100);
+        }
+    </script>
+
+</body>
+</html>
